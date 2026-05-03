@@ -1,4 +1,4 @@
-# Smart Transaction & Sentiment Ledger
+# Smart Transaction Ledger
 
 A full-stack project that processes raw financial transaction data, performs categorization and anomaly detection, and exposes insights through an API and dashboard interface.
 
